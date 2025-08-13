@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Priti",
+    "feedback": "Great UI!",
+    "tags": [
+      "UI",
+      "UX"
+    ],
+    "rating": 0,
+    "upvotes": 6
+  },
+  {
+    "name": "Prof. Timm Lueck",
+    "feedback": "good",
+    "rating": 5,
+    "tags": [
+      "ui"
+    ],
+    "upvotes": 2
+  },
+  {
+    "name": "Alice",
+    "feedback": "Amazing user experience. Loved the smooth animations!",
+    "rating": 5,
+    "tags": "UX, design, animation",
+    "upvotes": 12
+  },
+  {
+    "name": "Bob",
+    "feedback": "Pretty decent, but needs better navigation.",
+    "rating": 3,
+    "tags": "navigation, UI",
+    "upvotes": 5
+  },
+  {
+    "name": "Clara",
+    "feedback": "Loved the responsiveness on mobile devices.",
+    "rating": 4,
+    "tags": "mobile, responsive",
+    "upvotes": 8
+  },
+  {
+    "name": "David",
+    "feedback": "Can you add a dark mode please?",
+    "rating": 4,
+    "tags": "feature request, dark mode",
+    "upvotes": 6
+  },
+  {
+    "name": "Eva",
+    "feedback": "Perfect for beginners. Super clean layout.",
+    "rating": 5,
+    "tags": "beginner, layout",
+    "upvotes": 9
+  },
+  {
+    "name": "Frank",
+    "feedback": "Good idea but needs performance optimization.",
+    "rating": 3,
+    "tags": "performance",
+    "upvotes": 4
+  },
+  {
+    "name": "Grace",
+    "feedback": "I really like the colors and fonts used.",
+    "rating": 4,
+    "tags": "design, UI",
+    "upvotes": 7
+  },
+  {
+    "name": "Harry",
+    "feedback": "Form validation is a bit buggy.",
+    "rating": 2,
+    "tags": "form, validation",
+    "upvotes": 2
+  },
+  {
+    "name": "Ivy",
+    "feedback": "Simple and elegant. Great work!",
+    "rating": 5,
+    "tags": "simplicity, design",
+    "upvotes": 11
+  },
+  {
+    "name": "Jack",
+    "feedback": "Real-time updates would be a cool feature.",
+    "rating": 4,
+    "tags": "feature request, realtime",
+    "upvotes": 3
+  },
+  {
+    "name": "Kriti",
+    "feedback": "Loved the idea! Please add more tag filters.",
+    "rating": 4,
+    "tags": "feature request, tags",
+    "upvotes": 5
+  },
+  {
+    "name": "Leo",
+    "feedback": "Admin dashboard is super useful for quick insights.",
+    "rating": 5,
+    "tags": "dashboard, analytics",
+    "upvotes": 10
+  },
+  {
+    "name": "Mira",
+    "feedback": "I think upvoting system is great! Adds community feel.",
+    "rating": 5,
+    "tags": "community, upvote",
+    "upvotes": 13
+  },
+  {
+    "name": "Neil",
+    "feedback": "The layout looks a bit cluttered on smaller screens.",
+    "rating": 3,
+    "tags": "UX, responsive",
+    "upvotes": 2
+  },
+  {
+    "name": "Olivia",
+    "feedback": "Please add a way to sort reviews by rating.",
+    "rating": 4,
+    "tags": "feature request, sorting",
+    "upvotes": 6
+  },
+  {
+    "name": "Pranav",
+    "feedback": "This tracker could be great for product teams!",
+    "rating": 5,
+    "tags": "product, PM",
+    "upvotes": 9
+  },
+  {
+    "name": "Queenie",
+    "feedback": "Good project! Would love dark mode.",
+    "rating": 4,
+    "tags": "UI, dark mode",
+    "upvotes": 7
+  },
+  {
+    "name": "Ravi",
+    "feedback": "Add login to let users see their own feedback.",
+    "rating": 3,
+    "tags": "feature request, login",
+    "upvotes": 4
+  },
+  {
+    "name": "Sara",
+    "feedback": "Nice concept, consider adding charts for analytics.",
+    "rating": 5,
+    "tags": "analytics, chart",
+    "upvotes": 11
+  },
+  {
+    "name": "Tina",
+    "feedback": "Feedback filtering by tag works well. Good job!",
+    "rating": 5,
+    "tags": "filtering, tag",
+    "upvotes": 8
+  }
+]
+
